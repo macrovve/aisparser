@@ -1,0 +1,2 @@
+class SixBitException(Exception):
+    pass
